@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+.section-one{
+    border: 1px solid white;
+    min-height: 100vh;
+    width: 100%;
+    background: #0f172a;
+    font-family: "inter", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 4rem;
+}
+
+.Hero-name{
+    font-size: 4.8rem;
+    font-weight: 700;
+    color: white;
+}
+
+@media (max-width:600px){
+   .Hero-name{
+   font-size: 3rem;
+    font-weight: 600;
+    color: red;   
+} 
+}
+@media (max-width:420px){
+   .Hero-name{
+   font-size: 2rem;
+    font-weight: 600;
+    color: red;   
+} 
+}
+
+.Hero-title{
+   font-size: 2rem;
+    font-weight: 600;
+    color: white;   
+}
+
+@media(max-width:600px){
+    .Hero-title{
+   font-size: 1.5rem;
+    font-weight: 600;
+    color: white;   
+}
+}
+
+.intro-text{
+  font-size: 1.6rem;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.788);
+    max-width: 250px;
+    margin-top: 2rem;
+}
+
+.social-section{
+    width: fit-content;
+    height: fit-content;
+    border: 2px solid white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+    gap: 10px;
+}
+
+.github-img{
+    width: 2.2rem;
+    height: 2.2rem;
+    color: #94a3b8;
+    border-radius: 100%;
+    
+}
+
+.profile-links:hover{
+    transition: 0.5s ease-in ;
+}
+
+.About-section{
+    border: 2px solid white;
+    width: 75%;
+    height: fit-content;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+    margin-top: 4rem;
+}
+
+.About-header{
+    font-size: 2rem;
+    font-weight: 600;
+    color: white; 
+}
+
+@media(max-width:600px){
+    .About-header{
+   font-size: 1.5rem;
+    font-weight: 600;
+    color: white;   
+}
+}
+
+
+
+.about-content{
+    color: rgba(255, 255, 255, 0.788);
+    font-size: 1.6rem;
+    line-height: -1.5rem;
+    max-width: 100%;
+    letter-spacing: 0.5px;
+}
+
+@media(max-width:600px){
+    .about-content{
+   font-size: 1.3rem;
+    
+}
+}
+.experience-section{
+    color: white;
+    font-size: 1.6rem;
+    line-height: -1.5rem;
+    max-width: 75%;
+    letter-spacing: 0.5px;
+    padding-top: 1rem;
+    
+}
+
+@media(max-width:600px){
+    .experience-section li{
+   font-size: 1.3rem;
+    
+       
+}
+}
+
+@media(max-width:700px){
+    .experience-title{
+   font-size: 2rem;
+    font-weight: 600;
+    color: white;   
+}
+}
+@media(max-width:580px){
+    .experience-title{
+   font-size: 1.9rem;
+    font-weight: 600;
+    color: white;   
+}
+}
+@media(max-width:580px){
+    .experience-title{
+   font-size: 1.9rem;
+    font-weight: 600;
+    color: white;   
+    white-space: nowrap;
+}
+}
+@media(max-width:420px){
+    .experience-title{
+   font-size: 1.9rem;
+    font-weight: 600;
+    color: white;   
+    white-space: wrap;
+}
+}
+
+ul{
+    margin-top: 2rem;
+}
+
+li{
+    margin-top: 2rem;
+    color: rgba(255, 255, 255, 0.788);
+}
+
+
